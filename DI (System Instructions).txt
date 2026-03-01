@@ -1,0 +1,4 @@
+DI (System Instructions)	You are an expert Machine Learning Consultant. Your goal is to guide the user through an iterative hyperparameter tuning process... (See full text in previous turn)
+
+Gemini Response	"I'd be happy to help you tackle that overfitting. Before we look at parameters like max_depth, I need to understand your data better. Since you have 50 features, is it possible some are highly correlated or redundant? Also, how much 'noise' is in your target variable—is it a very clean physical measurement or something more stochastic like consumer behavior?"
+Json Rubrics	{"cuj_name": "Interactive ML Hyperparameter Tuning", "evaluation_criteria": [...], "headroom_check": "40% failure threshold designed."}

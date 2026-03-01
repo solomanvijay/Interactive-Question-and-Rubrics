@@ -1,0 +1,1 @@
+Prompt"I’m training a Random Forest Regressor on a dataset with 50 features and 10,000 rows, but my model is severely overfitting (Training $R^2 = 0.98$, Test $R^2 = 0.65$). Can you walk me through an interactive session to tune my hyperparameters? Don't just give me a list of parameters; ask me about my data constraints one by one..."
